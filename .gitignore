@@ -1,6 +1,4 @@
 # Secrets: never commit
-.env
-.env.*
 !.env.example
 firebase-service-account.json
 *firebase-adminsdk*.json
@@ -9,3 +7,4 @@ firebase-service-account.json
 # Build / deps
 node_modules
 dist
+config.bat
